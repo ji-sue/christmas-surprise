@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Project and Built by Jaycee -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Merry Christmas</title>
+  <meta name="description" content="A little Christmas gift. Click to open.">
+  <meta name="theme-color" content="#0a1530">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%81%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-label="3D Christmas gift"></canvas>
+
+  <div class="hero" id="hero">
+    <h1>Merry Christmas</h1>
+    <button id="start" type="button">Click me</button>
+  </div>
+
+  <p class="hint" id="hint" aria-live="polite">Tap the gift to open it</p>
+  <button class="again" id="again" type="button">Wrap it again</button>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
